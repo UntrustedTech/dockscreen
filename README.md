@@ -63,14 +63,18 @@ Dockscreen starts when you log in and waits for a phone. When you plug one in, i
 
 ## Bootable version (Dockscreen OS)
 
-**Still being tested, not ready to download yet.**
+**Test version:** [dockscreen-os_1.0.0_amd64.img.xz](https://github.com/UntrustedTech/dockscreen/releases/download/v1.0.0/dockscreen-os_1.0.0_amd64.img.xz) (544 MB). So far it has only run in a virtual machine, so expect problems on some computers.
 
 Start a computer from a USB stick and it becomes a screen for your phone, and nothing else. Plug in the phone and pick a mode, just like in the app. You don't need Linux, or any other system, on that computer.
 
 - **Computer:** 64-bit Intel or AMD with UEFI, which most have had since about 2012
 - **Stick:** 8 GB or more. Writing the image erases it.
+- **Write it:** use [balenaEtcher](https://etcher.balena.io) or GNOME Disks ("Restore Disk Image"). There is no need to unpack the file first. Then start the computer from the stick.
 - **Try it or keep it:** run it from the stick, or install it from Settings. Installing erases the whole disk you choose.
 - **Not in it yet:** Wi-Fi, Bluetooth, and saving screenshots or recordings. For internet on the phone, plug a network cable into the computer. This adds a small app to the phone.
+- **Updates:** it doesn't update itself. Write the new image to the stick instead.
+- **Keep the stick safe:** it holds the key your phone trusts. To cancel it, open Developer options on the phone and tap Revoke USB debugging authorizations.
+- **Licenses:** the `licenses` folder on the stick lists every included package and where to get its source code.
 
 ## Keys
 
