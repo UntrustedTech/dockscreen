@@ -1,0 +1,68 @@
+Dockscreen Source-Available License 1.0
+
+Copyright (c) 2026 UntrustedTech. All rights reserved.
+Original project: https://github.com/UntrustedTech/dockscreen
+
+"Dockscreen" means the source code, documentation, images and other files of
+this project, and the programs built from them. "UntrustedTech" is its original
+owner.
+
+This is not an open source license.
+
+1. What you may do
+
+   a. You may read the source code that UntrustedTech has made available to you.
+
+   b. You may install and run the official Dockscreen releases, downloaded from
+      https://untrustedtech.dev or the original project above, unchanged and on
+      your own devices. You may make the copies this requires.
+
+2. What you may not do without written permission from UntrustedTech
+
+   a. Use Dockscreen, or any part of it, in another project, product or service.
+
+   b. Change Dockscreen, translate it, or make anything based on it.
+
+   c. Copy, publish, share, sell, rent or sublicense Dockscreen or any part of
+      it, in any form, except for the copies allowed in section 1.
+
+   d. Remove or change this license, the copyright notice, or the name of the
+      original owner.
+
+3. If a copy exists anyway
+
+   Every copy of Dockscreen or of any part of it, whether or not it was allowed,
+   must:
+
+   a. include this whole license, unchanged;
+
+   b. state clearly that UntrustedTech is the original owner; and
+
+   c. link to the original project: https://github.com/UntrustedTech/dockscreen
+
+   Doing this does not turn a copy that section 2 forbids into an allowed one.
+
+4. Parts made by others
+
+   Dockscreen comes with programs made by others, listed in THIRD-PARTY.md.
+   Those parts are under their own licenses. Nothing in this license limits what
+   those licenses allow you to do with them.
+
+5. Your other rights
+
+   This license does not limit rights that the law gives you and that cannot be
+   taken away by a license, or rights you have under the terms of the website
+   that hosts the original project.
+
+6. End of this license
+
+   Your rights under section 1 end if you break this license. You must then stop
+   using Dockscreen and delete your copies. Sections 2 to 7 stay in force.
+
+7. No warranty
+
+   DOCKSCREEN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. TO THE EXTENT THE LAW ALLOWS, UNTRUSTEDTECH IS NOT LIABLE FOR ANY
+   DAMAGE OR LOSS THAT COMES FROM DOCKSCREEN OR ITS USE.
+
+To ask for permission: support@untrustedtech.dev
